@@ -1,0 +1,28 @@
+{
+  "name": "swiggylike-app",
+  "version": "1.0.0",
+  "description": "swiggy like app",
+  "keywords": [
+    "practicing",
+    "swiggy",
+    "like",
+    "app"
+  ],
+  "license": "ISC",
+  "author": "Srinivas Nalamati",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest",
+    "clean": "rimraf .parcel-cache dist node_modules"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-router-dom": "^6.17.0"
+  }
+}
